@@ -1,0 +1,702 @@
+{
+  "Physics_lab_1": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_lab_2": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_lab_3": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": 301,
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_lab_4": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_lab_5": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_lab_6": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_lab_7": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_classroom_1": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_classroom_2": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_classroom_3": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_classroom_4": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_classroom_5": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Physics_classroom_6": {
+    "Saturday": {
+      "08:30": 301,
+      "10:00": 301,
+      "11:30": 301,
+      "14:00": "EMPTY",
+      "15:30": 301,
+      "17:00": 301
+    },
+    "Sunday": {
+      "08:30": 301,
+      "10:00": 301,
+      "11:30": 301,
+      "14:00": 301,
+      "15:30": 301,
+      "17:00": 301
+    },
+    "Monday": {
+      "08:30": 301,
+      "10:00": 301,
+      "11:30": 301,
+      "14:00": 301,
+      "15:30": 301,
+      "17:00": 301
+    },
+    "Tuesday": {
+      "08:30": 301,
+      "10:00": 301,
+      "11:30": 301,
+      "14:00": 301,
+      "15:30": 301,
+      "17:00": 301
+    },
+    "Wednesday": {
+      "08:30": 301,
+      "10:00": 301,
+      "11:30": 301,
+      "14:00": 301,
+      "15:30": 301,
+      "17:00": 301
+    },
+    "Thursday": {
+      "08:30": 301,
+      "10:00": 301,
+      "11:30": 301,
+      "14:00": 301,
+      "15:30": 301,
+      "17:00": 301
+    }
+  },
+  "Physics_classroom_7": {
+    "Saturday": {
+      "08:30": 302,
+      "10:00": 302,
+      "11:30": 302,
+      "14:00": 302,
+      "15:30": 302,
+      "17:00": 302
+    },
+    "Sunday": {
+      "08:30": 302,
+      "10:00": 302,
+      "11:30": 302,
+      "14:00": 302,
+      "15:30": 302,
+      "17:00": 302
+    },
+    "Monday": {
+      "08:30": 302,
+      "10:00": 302,
+      "11:30": 302,
+      "14:00": 302,
+      "15:30": 302,
+      "17:00": 302
+    },
+    "Tuesday": {
+      "08:30": 302,
+      "10:00": 302,
+      "11:30": 302,
+      "14:00": 302,
+      "15:30": 302,
+      "17:00": 302
+    },
+    "Wednesday": {
+      "08:30": 302,
+      "10:00": 302,
+      "11:30": 302,
+      "14:00": 302,
+      "15:30": 302,
+      "17:00": 302
+    },
+    "Thursday": {
+      "08:30": 302,
+      "10:00": 302,
+      "11:30": 302,
+      "14:00": 302,
+      "15:30": 302,
+      "17:00": 302
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "common": {
+    "welcome": "Welcome",
+    "login": "Login",
+    "signup": "Sign Up",
+    "logout": "Logout",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "error": "Error",
+    "success": "Success",
+    "loading": "Loading...",
+    "home": "Home",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "auth": {
+    "userId": "User ID",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "confirmPassword": "Confirm Password",
+    "selectRole": "Select Your Role",
+    "student": "Student",
+    "teacher": "Teacher",
+    "guest": "Guest",
+    "loginButton": "Log In",
+    "signupButton": "Create Account",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "signupLink": "Sign up",
+    "loginLink": "Log in",
+    "enterId": "Enter your student/teacher ID",
+    "enterEmail": "Enter your email address",
+    "enterPassword": "Enter your password",
+    "enterFirstName": "Enter your first name",
+    "enterLastName": "Enter your last name",
+    "enterConfirmPassword": "Confirm your password"
+  },
+  "student": {
+    "dashboard": "Student Dashboard",
+    "scan": "Scan",
+    "scanQR": "Scan QR Code",
+    "attendance": "Attendance Scanning",
+    "recentScans": "Recent Scans",
+    "instructions": "Instructions",
+    "scanButton": "Scan QR Code",
+    "noScans": "No recent scans found. Start scanning QR codes to record your attendance."
+  },
+  "teacher": {
+    "dashboard": "Teacher Dashboard",
+    "qrGenerator": "QR Generator",
+    "students": "Students",
+    "generateQR": "Generate Attendance QR Code",
+    "sessionName": "Session Name",
+    "sessionPlaceholder": "e.g., Math 101 Lecture",
+    "generateButton": "Generate QR Code",
+    "generatedQR": "Generated QR Code",
+    "copyData": "Copy Data",
+    "clearQR": "Clear QR"
+  },
+  "guest": {
+    "welcome": "Welcome, Guest!",
+    "explore": "Explore University Resources",
+    "about": "About This App",
+    "studentFeatures": "Student Features",
+    "teacherFeatures": "Teacher Features",
+    "gettingStarted": "Getting Started",
+    "createAccount": "Create Account",
+    "universityInfo": "University Information"
+  },
+  "profile": {
+    "personalInfo": "Personal Information",
+    "accountInfo": "Account Information",
+    "actions": "Actions",
+    "saveChanges": "Save Changes",
+    "userId": "User ID",
+    "role": "Role",
+    "department": "Department"
+  },
+  "errors": {
+    "fillFields": "Please fill in all fields",
+    "enterId": "Please enter your ID",
+    "enterEmail": "Please enter your email",
+    "enterPassword": "Please enter your password",
+    "enterRole": "Please select your role",
+    "passwordsMatch": "Passwords do not match",
+    "loginError": "Failed to log in. Please try again.",
+    "signupError": "Failed to create account. Please try again.",
+    "saveError": "Failed to save information. Please try again."
+  },
+  "success": {
+    "loginSuccess": "Login successful!",
+    "signupSuccess": "Account created successfully!",
+    "saveSuccess": "Information saved successfully!",
+    "profileUpdate": "Profile updated successfully!",
+    "qrCopied": "QR Code data copied to clipboard!"
+  },
+  "theme": {
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "language": "Language"
+  }
+}

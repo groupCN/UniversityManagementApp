@@ -1,0 +1,702 @@
+{
+  "Biology_lab_1": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_lab_2": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_lab_3": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": 401,
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_lab_4": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_lab_5": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_lab_6": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_lab_7": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_classroom_1": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_classroom_2": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_classroom_3": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_classroom_4": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_classroom_5": {
+    "Saturday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Sunday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Monday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Tuesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Wednesday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    },
+    "Thursday": {
+      "08:30": "EMPTY",
+      "10:00": "EMPTY",
+      "11:30": "EMPTY",
+      "14:00": "EMPTY",
+      "15:30": "EMPTY",
+      "17:00": "EMPTY"
+    }
+  },
+  "Biology_classroom_6": {
+    "Saturday": {
+      "08:30": 401,
+      "10:00": 401,
+      "11:30": 401,
+      "14:00": "EMPTY",
+      "15:30": 401,
+      "17:00": 401
+    },
+    "Sunday": {
+      "08:30": 401,
+      "10:00": 401,
+      "11:30": 401,
+      "14:00": 401,
+      "15:30": 401,
+      "17:00": 401
+    },
+    "Monday": {
+      "08:30": 401,
+      "10:00": 401,
+      "11:30": 401,
+      "14:00": 401,
+      "15:30": 401,
+      "17:00": 401
+    },
+    "Tuesday": {
+      "08:30": 401,
+      "10:00": 401,
+      "11:30": 401,
+      "14:00": 401,
+      "15:30": 401,
+      "17:00": 401
+    },
+    "Wednesday": {
+      "08:30": 401,
+      "10:00": 401,
+      "11:30": 401,
+      "14:00": 401,
+      "15:30": 401,
+      "17:00": 401
+    },
+    "Thursday": {
+      "08:30": 401,
+      "10:00": 401,
+      "11:30": 401,
+      "14:00": 401,
+      "15:30": 401,
+      "17:00": 401
+    }
+  },
+  "Biology_classroom_7": {
+    "Saturday": {
+      "08:30": 402,
+      "10:00": 402,
+      "11:30": 402,
+      "14:00": 402,
+      "15:30": 402,
+      "17:00": 402
+    },
+    "Sunday": {
+      "08:30": 402,
+      "10:00": 402,
+      "11:30": 402,
+      "14:00": 402,
+      "15:30": 402,
+      "17:00": 402
+    },
+    "Monday": {
+      "08:30": 402,
+      "10:00": 402,
+      "11:30": 402,
+      "14:00": 402,
+      "15:30": 402,
+      "17:00": 402
+    },
+    "Tuesday": {
+      "08:30": 402,
+      "10:00": 402,
+      "11:30": 402,
+      "14:00": 402,
+      "15:30": 402,
+      "17:00": 402
+    },
+    "Wednesday": {
+      "08:30": 402,
+      "10:00": 402,
+      "11:30": 402,
+      "14:00": 402,
+      "15:30": 402,
+      "17:00": 402
+    },
+    "Thursday": {
+      "08:30": 402,
+      "10:00": 402,
+      "11:30": 402,
+      "14:00": 402,
+      "15:30": 402,
+      "17:00": 402
+    }
+  }
+}

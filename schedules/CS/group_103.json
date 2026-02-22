@@ -1,0 +1,162 @@
+{
+  "group_id": 103,
+  "specialty": "CS",
+  "schedule": {
+    "Saturday": {
+      "08:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "10:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "11:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "14:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "15:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "17:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      }
+    },
+    "Sunday": {
+      "08:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "10:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "11:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "14:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "15:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "17:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      }
+    },
+    "Monday": {
+      "08:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "10:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "11:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "14:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "15:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "17:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      }
+    },
+    "Tuesday": {
+      "08:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "10:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "11:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "14:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "15:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "17:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      }
+    },
+    "Wednesday": {
+      "08:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "10:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "11:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "14:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "15:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "17:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      }
+    },
+    "Thursday": {
+      "08:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "10:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "11:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "14:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "15:30": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      },
+      "17:00": {
+        "room": "CS_classroom_6",
+        "type": "classroom"
+      }
+    }
+  }
+}

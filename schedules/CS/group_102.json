@@ -1,0 +1,162 @@
+{
+  "group_id": 102,
+  "specialty": "CS",
+  "schedule": {
+    "Saturday": {
+      "08:30": {
+        "room": "CS_classroom_5",
+        "type": "classroom"
+      },
+      "10:00": {
+        "room": "CS_classroom_5",
+        "type": "classroom"
+      },
+      "11:30": {
+        "room": "CS_classroom_5",
+        "type": "classroom"
+      },
+      "14:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "15:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "17:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      }
+    },
+    "Sunday": {
+      "08:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "10:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "11:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "14:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "15:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "17:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      }
+    },
+    "Monday": {
+      "08:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "10:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "11:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "14:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "15:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "17:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      }
+    },
+    "Tuesday": {
+      "08:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "10:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "11:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "14:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "15:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "17:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      }
+    },
+    "Wednesday": {
+      "08:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "10:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "11:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "14:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "15:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "17:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      }
+    },
+    "Thursday": {
+      "08:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "10:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "11:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "14:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "15:30": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      },
+      "17:00": {
+        "room": "CS_lab_1",
+        "type": "lab"
+      }
+    }
+  }
+}

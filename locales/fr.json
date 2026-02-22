@@ -1,0 +1,105 @@
+{
+  "common": {
+    "welcome": "Bienvenue",
+    "login": "Connexion",
+    "signup": "S'inscrire",
+    "logout": "Déconnexion",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "error": "Erreur",
+    "success": "Succès",
+    "loading": "Chargement...",
+    "home": "Accueil",
+    "profile": "Profil",
+    "settings": "Paramètres"
+  },
+  "auth": {
+    "userId": "ID Utilisateur",
+    "email": "Email",
+    "password": "Mot de passe",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "confirmPassword": "Confirmer le mot de passe",
+    "selectRole": "Sélectionnez votre rôle",
+    "student": "Étudiant",
+    "teacher": "Enseignant",
+    "guest": "Invité",
+    "loginButton": "Se connecter",
+    "signupButton": "Créer un compte",
+    "noAccount": "Vous n'avez pas de compte ?",
+    "haveAccount": "Vous avez déjà un compte ?",
+    "signupLink": "S'inscrire",
+    "loginLink": "Connexion",
+    "enterId": "Entrez votre ID d'étudiant/enseignant",
+    "enterEmail": "Entrez votre adresse email",
+    "enterPassword": "Entrez votre mot de passe",
+    "enterFirstName": "Entrez votre prénom",
+    "enterLastName": "Entrez votre nom",
+    "enterConfirmPassword": "Confirmez votre mot de passe"
+  },
+  "student": {
+    "dashboard": "Tableau de bord étudiant",
+    "scan": "Scanner",
+    "scanQR": "Scanner le code QR",
+    "attendance": "Scan de présence",
+    "recentScans": "Scans récents",
+    "instructions": "Instructions",
+    "scanButton": "Scanner le code QR",
+    "noScans": "Aucun scan récent trouvé. Commencez à scanner les codes QR pour enregistrer votre présence."
+  },
+  "teacher": {
+    "dashboard": "Tableau de bord enseignant",
+    "qrGenerator": "Générateur QR",
+    "students": "Étudiants",
+    "generateQR": "Générer un code QR de présence",
+    "sessionName": "Nom de la session",
+    "sessionPlaceholder": "ex: Cours de Math 101",
+    "generateButton": "Générer le code QR",
+    "generatedQR": "Code QR généré",
+    "copyData": "Copier les données",
+    "clearQR": "Effacer le QR"
+  },
+  "guest": {
+    "welcome": "Bienvenue, Invité !",
+    "explore": "Explorer les ressources universitaires",
+    "about": "À propos de cette application",
+    "studentFeatures": "Fonctionnalités étudiantes",
+    "teacherFeatures": "Fonctionnalités enseignantes",
+    "gettingStarted": "Pour commencer",
+    "createAccount": "Créer un compte",
+    "universityInfo": "Informations universitaires"
+  },
+  "profile": {
+    "personalInfo": "Informations personnelles",
+    "accountInfo": "Informations du compte",
+    "actions": "Actions",
+    "saveChanges": "Sauvegarder les modifications",
+    "userId": "ID Utilisateur",
+    "role": "Rôle",
+    "department": "Département"
+  },
+  "errors": {
+    "fillFields": "Veuillez remplir tous les champs",
+    "enterId": "Veuillez entrer votre ID",
+    "enterEmail": "Veuillez entrer votre email",
+    "enterPassword": "Veuillez entrer votre mot de passe",
+    "enterRole": "Veuillez sélectionner votre rôle",
+    "passwordsMatch": "Les mots de passe ne correspondent pas",
+    "loginError": "Échec de la connexion. Veuillez réessayer.",
+    "signupError": "Échec de la création du compte. Veuillez réessayer.",
+    "saveError": "Échec de la sauvegarde des informations. Veuillez réessayer."
+  },
+  "success": {
+    "loginSuccess": "Connexion réussie !",
+    "signupSuccess": "Compte créé avec succès !",
+    "saveSuccess": "Informations sauvegardées avec succès !",
+    "profileUpdate": "Profil mis à jour avec succès !",
+    "qrCopied": "Données du code QR copiées dans le presse-papiers !"
+  },
+  "theme": {
+    "darkMode": "Mode sombre",
+    "lightMode": "Mode clair",
+    "language": "Langue"
+  }
+}

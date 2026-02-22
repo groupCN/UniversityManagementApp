@@ -1,0 +1,105 @@
+{
+  "common": {
+    "welcome": "مرحباً",
+    "login": "تسجيل الدخول",
+    "signup": "إنشاء حساب",
+    "logout": "تسجيل الخروج",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
+    "error": "خطأ",
+    "success": "نجاح",
+    "loading": "جاري التحميل...",
+    "home": "الرئيسية",
+    "profile": "الملف الشخصي",
+    "settings": "الإعدادات"
+  },
+  "auth": {
+    "userId": "رقم المستخدم",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "confirmPassword": "تأكيد كلمة المرور",
+    "selectRole": "اختر دورك",
+    "student": "طالب",
+    "teacher": "معلم",
+    "guest": "زائر",
+    "loginButton": "تسجيل الدخول",
+    "signupButton": "إنشاء الحساب",
+    "noAccount": "ليس لديك حساب؟",
+    "haveAccount": "لديك حساب بالفعل؟",
+    "signupLink": "إنشاء حساب",
+    "loginLink": "تسجيل الدخول",
+    "enterId": "أدخل رقم الطالب/المعلم الخاص بك",
+    "enterEmail": "أدخل عنوان بريدك الإلكتروني",
+    "enterPassword": "أدخل كلمة المرور الخاصة بك",
+    "enterFirstName": "أدخل اسمك الأول",
+    "enterLastName": "أدخل اسم عائلتك",
+    "enterConfirmPassword": "أكد كلمة المرور الخاصة بك"
+  },
+  "student": {
+    "dashboard": "لوحة تحكم الطالب",
+    "scan": "مسح",
+    "scanQR": "مسح رمز الاستجابة السريعة",
+    "attendance": "مسح الحضور",
+    "recentScans": "عمليات المسح الأخيرة",
+    "instructions": "التعليمات",
+    "scanButton": "مسح رمز الاستجابة السريعة",
+    "noScans": "لم يتم العثور على عمليات مسح حديثة. ابدأ في مسح رموز الاستجابة السريعة لتسجيل حضورك."
+  },
+  "teacher": {
+    "dashboard": "لوحة تحكم المعلم",
+    "qrGenerator": "مولد رمز الاستجابة السريعة",
+    "students": "الطلاب",
+    "generateQR": "إنشاء رمز حضور الاستجابة السريعة",
+    "sessionName": "اسم الجلسة",
+    "sessionPlaceholder": "مثلاً، محاضرة الرياضيات 101",
+    "generateButton": "إنشاء رمز الاستجابة السريعة",
+    "generatedQR": "رمز الاستجابة السريعة المُنشأ",
+    "copyData": "نسخ البيانات",
+    "clearQR": "مسح رمز الاستجابة السريعة"
+  },
+  "guest": {
+    "welcome": "مرحباً، زائر!",
+    "explore": "استكشف موارد الجامعة",
+    "about": "عن هذا التطبيق",
+    "studentFeatures": "ميزات الطالب",
+    "teacherFeatures": "ميزات المعلم",
+    "gettingStarted": "البدء",
+    "createAccount": "إنشاء حساب",
+    "universityInfo": "معلومات الجامعة"
+  },
+  "profile": {
+    "personalInfo": "المعلومات الشخصية",
+    "accountInfo": "معلومات الحساب",
+    "actions": "الإجراءات",
+    "saveChanges": "حفظ التغييرات",
+    "userId": "رقم المستخدم",
+    "role": "الدور",
+    "department": "القسم"
+  },
+  "errors": {
+    "fillFields": "يرجى ملء جميع الحقول",
+    "enterId": "يرجى إدخال رقمك",
+    "enterEmail": "يرجى إدخال بريدك الإلكتروني",
+    "enterPassword": "يرجى إدخال كلمة المرور الخاصة بك",
+    "enterRole": "يرجى اختيار دورك",
+    "passwordsMatch": "كلمات المرور غير متطابقة",
+    "loginError": "فشل في تسجيل الدخول. يرجى المحاولة مرة أخرى.",
+    "signupError": "فشل في إنشاء الحساب. يرجى المحاولة مرة أخرى.",
+    "saveError": "فشل في حفظ المعلومات. يرجى المحاولة مرة أخرى."
+  },
+  "success": {
+    "loginSuccess": "تسجيل الدخول ناجح!",
+    "signupSuccess": "تم إنشاء الحساب بنجاح!",
+    "saveSuccess": "تم حفظ المعلومات بنجاح!",
+    "profileUpdate": "تم تحديث الملف الشخصي بنجاح!",
+    "qrCopied": "تم نسخ بيانات رمز الاستجابة السريعة إلى الحافظة!"
+  },
+  "theme": {
+    "darkMode": "الوضع الداكن",
+    "lightMode": "الوضع الفاتح",
+    "language": "اللغة"
+  }
+}
